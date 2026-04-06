@@ -1,5 +1,7 @@
 # Contributing to DeerFlow
 
+[English](./CONTRIBUTING.md) | [中文](./CONTRIBUTING_zh.md)
+
 Thank you for your interest in contributing to DeerFlow! This guide will help you set up your development environment and understand our development workflow.
 
 ## Development Environment Setup
